@@ -77,8 +77,6 @@ A backend project focused on relational database
 design, SQL queries, data retrieval and efficient
 database operations using MySQL.
 
-Includes joins, subqueries, aggregate functions,
-filtering, sorting and data manipulation.
 
 `Python` `Django REST Framework` `MySQL` `SQL`
 
