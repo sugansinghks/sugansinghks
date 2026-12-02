@@ -88,11 +88,9 @@ personalized workout planning and nutrition tools.
 
 ### 📦 SupplyMind
 
-**Multi-Agent Procurement System**
+**Product-feedback-drf-api**
 
-AI-driven procurement workflow focused on inventory
-intelligence, supplier discovery, quote analysis
-and purchase order automation.
+Designed relational database schemas using MySQL, developed SQL queries for data retrieval and analysis, and applied joins, subqueries, and aggregate functions to extract insights. Performed data manipulation, filtering, sorting, and grouping to maintain data accuracy and support efficient database operations.
 
 `Generative AI` `AI Agents` `Automation`
 
@@ -101,26 +99,17 @@ and purchase order automation.
 <tr>
 <td width="50%" valign="top">
 
-### 🎯 Job Placement Prediction
+### 🎯 MLOPS
 
 **End-to-End Machine Learning & MLOps**
 
-A machine learning application designed to predict
-student placement outcomes through academic and
-employability-related features.
+A machine learning-based car price prediction system integrating Linear Regression, Streamlit, Django REST API, and React.js for interactive and scalable predictions.
 
 `Python` `Machine Learning` `Classification` `MLOps`
 
 </td>
 <td width="50%" valign="top">
 
-### 💬 Text Emotion Classification
-
-**NLP-Powered Emotion Recognition**
-
-A natural language processing project that classifies
-text into six emotion categories using machine
-learning techniques.
 
 `Python` `NLP` `spaCy` `Text Classification`
 
