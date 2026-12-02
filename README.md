@@ -44,23 +44,6 @@ machine learning and real-world functionality.
 </tr>
 </table>
 
-```python
-class AIEngineer:
-
-    def __init__(self):
-        self.name = "Sugansingh Kumaran"
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Generative AI",
-            "Natural Language Processing",
-            "RAG Systems"
-        ]
-
-    def mission(self):
-        return "Build intelligence. Solve problems. Create impact."
-```
-
 ---
 
 ## 🚀 Project Spotlight
@@ -80,38 +63,39 @@ personalized workout planning and nutrition tools.
 `Python` `RAG` `LangChain` `FAISS` `Groq` `MongoDB`
 
 <a href="https://fitfusion-ai-gnhzxod6memtevjkjqvxes.streamlit.app/">
-<img src="https://img.shields.io/badge/Live_Demo-7C3AED?style=flat-square&logo=streamlit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Live_Demo-7C3AED?style=flat-square&logo=streamlit&logoColor=white"/>
 </a>
 
 </td>
 <td width="50%" valign="top">
 
-### 📦 SupplyMind
+### 📦 Product Feedback REST API
 
-**Product-feedback-drf-api**
+**Backend Development & Database Management**
 
-Designed relational database schemas using MySQL, developed SQL queries for data retrieval and analysis, and applied joins, subqueries, and aggregate functions to extract insights. Performed data manipulation, filtering, sorting, and grouping to maintain data accuracy and support efficient database operations.
+A backend project focused on relational database
+design, SQL queries, data retrieval and efficient
+database operations using MySQL.
 
-`Generative AI` `AI Agents` `Automation`
+Includes joins, subqueries, aggregate functions,
+filtering, sorting and data manipulation.
+
+`Python` `Django REST Framework` `MySQL` `SQL`
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
-### 🎯 MLOPS
+### 🚗 Car Price Prediction — MLOps
 
-**End-to-End Machine Learning & MLOps**
+**End-to-End Machine Learning Application**
 
-A machine learning-based car price prediction system integrating Linear Regression, Streamlit, Django REST API, and React.js for interactive and scalable predictions.
+A machine learning-based car price prediction system
+integrating Linear Regression, Streamlit, Django REST API
+and React.js for interactive and scalable predictions.
 
-`Python` `Machine Learning` `Classification` `MLOps`
-
-</td>
-<td width="50%" valign="top">
-
-
-`Python` `NLP` `spaCy` `Text Classification`
+`Python` `Linear Regression` `Streamlit` `Django REST API` `React.js` `MLOps`
 
 </td>
 </tr>
